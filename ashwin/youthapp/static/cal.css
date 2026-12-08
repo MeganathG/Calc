@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.man {
+    
+    border: solid black;
+    border-width: 6px;
+    border-radius:20px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+     
+
+
+}
