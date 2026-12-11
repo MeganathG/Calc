@@ -1,33 +1,34 @@
 <html>
-    <head>
-        <title> Calculator </title>
-        <script src="cal.js"></script>
-        <link href="cal.css" rel="stylesheet">
-    </head>
-    <body>
-        <div class="man">
-        <h1>Meganath.G (26019301)</h1>
-            <input type="text" id="t1" disabled>
-            <br></br>
-            <button onclick="AC()">AC</button>
-            <button onclick="AppendNumber('1')">1</button>
-            <button onclick="AppendNumber('2')">2</button>
-            <button onclick="AppendOperator('*')">X</button>
-            <br></br>
-            <button onclick="AppendNumber('3')">3</button>
-            <button onclick="AppendNumber('4')">4</button>
-            <button onclick="AppendNumber('5')">5</button>
-            <button onclick="AppendOperator('/')">/</button>
-            <br></br>
-            <button onclick="AppendNumber('6')">6</button>
-            <button onclick="AppendNumber('7')">7</button>
-            <button onclick="AppendNumber('8')">8</button>
-            <button onclick="AppendOperator('+')">+</button>
-            <br></br>
-            <button onclick="AppendNumber('9')">9</button>
-            <button onclick="AppendNumber('0')">0</button>
-            <button onclick="AppendOperator('-')">-</button>
-            <button onclick="result()">=</button>
-        </div>
-    </body>
+<head>
+  <title> My Calculator</title>
+  <link rel="stylesheet" href="cal.css">
+  <script src="meg.js"></script>
+</head>
+<body>
+
+<div class="calculator">
+  <h3> Meganath.G (26019301) </h3>
+   <input type="text" id="screen" disabled>
+   <br><br>
+
+    <button onclick="append('1')">1</button>
+    <button onclick="append('2')">2</button>
+    <button onclick="append('3')">3</button>
+    <button onclick="append('/')">/</button><br><br>
+    <button onclick="append('4')">4</button>
+    <button onclick="append('5')">5</button>
+    <button onclick="append('6')">6</button>
+    <button onclick="append('*')">*</button><br><br>
+    <button onclick="append('7')">7</button>
+    <button onclick="append('8')">8</button>
+    <button onclick="append('9')">9</button>
+    <button onclick="append('-')">-</button><br><br>
+    <button onclick="append('0')">0</button>
+    <button onclick="equalto()">=</button>
+    <button onclick="remove()">AC</button>
+    <button onclick="append('+')">+</button>
+  </div>
+</div>
+
+</body>
 </html>

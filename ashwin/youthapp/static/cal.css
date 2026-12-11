@@ -1,19 +1,47 @@
-body{
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
 }
 
-.man {
-    
-    border: solid black;
-    border-width: 6px;
-    border-radius:20px;
+.calculator {
+    width: 300px;
+    margin: 100px auto;
     padding: 20px;
-    width: 260px;
-    text-align: center;
-     
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 15px;
+}
 
+h3 {
+    color: darkblue;
+}
 
+#screen {
+    width: 90%;
+    height: 40px;
+    font-size: 22px;
+    text-align: right;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+button {
+    width: 55px;
+    height: 45px;
+    font-size: 18px;
+    background-color: lightgray;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+button:active {
+    background-color: yellow;
 }

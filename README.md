@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:11.12.26
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -30,82 +30,113 @@ Publish the website in Localhost.
 cal.html
 
 <html>
-    <head>
-        <title> Calculator </title>
-        <script src="cal.js"></script>
-        <link href="cal.css" rel="stylesheet">
-    </head>
-    <body>
-        <div class="man">
-        <h1>Meganath.G (26019301)</h1>
-            <input type="text" id="t1" disabled>
-            <br></br>
-            <button onclick="AC()">AC</button>
-            <button onclick="AppendNumber('1')">1</button>
-            <button onclick="AppendNumber('2')">2</button>
-            <button onclick="AppendOperator('*')">X</button>
-            <br></br>
-            <button onclick="AppendNumber('3')">3</button>
-            <button onclick="AppendNumber('4')">4</button>
-            <button onclick="AppendNumber('5')">5</button>
-            <button onclick="AppendOperator('/')">/</button>
-            <br></br>
-            <button onclick="AppendNumber('6')">6</button>
-            <button onclick="AppendNumber('7')">7</button>
-            <button onclick="AppendNumber('8')">8</button>
-            <button onclick="AppendOperator('+')">+</button>
-            <br></br>
-            <button onclick="AppendNumber('9')">9</button>
-            <button onclick="AppendNumber('0')">0</button>
-            <button onclick="AppendOperator('-')">-</button>
-            <button onclick="result()">=</button>
-        </div>
-    </body>
+<head>
+  <title> My Calculator</title>
+  <link rel="stylesheet" href="cal.css">
+  <script src="meg.js"></script>
+</head>
+<body>
+
+<div class="calculator">
+  <h3> Meganath.G (26019301) </h3>
+   <input type="text" id="screen" disabled>
+   <br><br>
+
+    <button onclick="append('1')">1</button>
+    <button onclick="append('2')">2</button>
+    <button onclick="append('3')">3</button>
+    <button onclick="append('/')">/</button><br><br>
+    <button onclick="append('4')">4</button>
+    <button onclick="append('5')">5</button>
+    <button onclick="append('6')">6</button>
+    <button onclick="append('*')">*</button><br><br>
+    <button onclick="append('7')">7</button>
+    <button onclick="append('8')">8</button>
+    <button onclick="append('9')">9</button>
+    <button onclick="append('-')">-</button><br><br>
+    <button onclick="append('0')">0</button>
+    <button onclick="equalto()">=</button>
+    <button onclick="remove()">AC</button>
+    <button onclick="append('+')">+</button>
+  </div>
+</div>
+
+</body>
 </html>
+
 
 cal.css
 
-body{
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.man {
-    
-    border: solid black;
-    border-width: 6px;
-    border-radius:20px;
-    padding: 20px;
-    width: 260px;
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
     text-align: center;
-     
-
-
 }
 
-cal.js
+.calculator {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 15px;
+}
 
-function AppendNumber(x) {
-    document.getElementById('t1').value+=x;
-    
+h3 {
+    color: darkblue;
 }
-function AppendOperator(y){
-    document.getElementById('t1').value+=y;
+
+#screen {
+    width: 90%;
+    height: 40px;
+    font-size: 22px;
+    text-align: right;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
 }
-function AC(){
-    document.getElementById('t1').value=" ";
+
+button {
+    width: 55px;
+    height: 45px;
+    font-size: 18px;
+    background-color: lightgray;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
 }
-function result(){
-    var expr=document.getElementById('t1').value;
-    document.getElementById('t1').value=eval(expr);
+
+button:hover {
+    background-color: orange;
 }
+
+button:active {
+    background-color: yellow;
+}
+
+
+meg.js
+
+function append(d)
+{
+    var display=document.getElementById("screen").value+=d;
+
+}
+function equalto()
+{
+    var expr=document.getElementById("screen").value;
+    document.getElementById("screen").value=eval(expr);
+
+}
+function remove()
+{
+    document.getElementById("screen").value='';
+}
+
+
 
 ```
 ## OUTPUT:
-
-![alt text]({7A6DF83E-2926-4A9E-929B-384E71E7EDE5}.png)
-
+![alt text](image.png)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
